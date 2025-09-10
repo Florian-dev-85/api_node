@@ -1,0 +1,8 @@
+[functions]
+  node_bundler = "esbuild"     # ou "zisi"
+  directory   = "netlify/functions"
+
+[[redirects]]
+  from = "/api/*"
+  to   = "/.netlify/functions/express/:splat"
+  status = 200
